@@ -3,23 +3,60 @@
 
 <head>
   <meta charset="utf-8">
-  <title>CS208 - Starter Code (UPDATE ME)!</title>
+  <title>Starting Lineup</title>
   <meta name="description" content="">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <link rel="stylesheet" href="style.css">
+  <script src="script.js"></script>
 </head>
 
 <body>
-  <h1>HTML Rocks!!</h1>
-  <ul>
-  <li><a href="/hello">Click here to say hello</a></li>
-  <li><button id="hello-link">Click Me!</button></li>
-  <li><button id="joke-button">Dad Joke!</button></li>
-  <script src="script.js"></script>
-  </ul>
-  <img src="funny.png" alt="Funny Image" width="300" height="200">
+  <h1>Starting Lineup</h1>
+  <p>
+  <fieldset>
+    <legend>Status</legend>
+    <input type="radio" name="status" value="Draft" id="draft">
+    <label for="draft">Draft</label>
+    <input type="radio" name="status" value="Final" checked id="final">
+    <label for="final">Final</label>
+  </fieldset>
+  </p>
 
-  <h2 id="joke-display"></h2>
+  <p>Date:
+  <select name="gameDate" id="gameDate">
+      <option value="March 20">March 20</option>
+      <option value="March 24">March 24</option>
+      <option value="April 2">April 2</option>
+      <option value="April 6">April 6</option>
+      <option value="April 13">April 13</option>
+      </select>
+    </p>
+
+    <p>
+    <fieldset id="players">
+      <legend>Players</legend>
+      <label class="player">
+      <input type="checkbox" name="players" value="Aarav Agarwal">
+      Aarav Agarwal</label>
+      <label class="player">
+      <input type="checkbox" name="players" value="Ava Johnson">
+      Ava Johnson</label>
+      <label class="player">
+      <input type="checkbox" name="players" value="Julio Ortiz">
+      Julio Ortiz</label>
+      <label class="player">
+      <input type="checkbox" name="players" value="Liam Rubio">
+      Liam Rubio</label>
+      <label class="player">
+      <input type="checkbox" name="players" value="Emma Witherspoon">
+      Emma Witherspoon</label>
+    </fieldset>
+    </p>
+
+    <p>
+    <input class="submit" type="submit" value="Submit">
+    </p>
+
+    <div id="output"></div>
 </body>
-
 </html>
